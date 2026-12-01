@@ -45,4 +45,5 @@ A complete business system built for a retail company with several branches and 
 ## 📫 Contact
 
 - Email: [ergshbek2004@gmail.com](mailto:ergshbek2004@gmail.com)
+- Phone number: +998998703298
 - Open to remote AI/ML engineering roles and freelance projects.
