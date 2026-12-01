@@ -40,6 +40,7 @@ A complete business system built for a retail company with several branches and 
 | [wakeword](https://github.com/Ergashbek0303/wakeword) | On-device wake-word detection | C, ESP32 |
 | [gpt-article](https://github.com/Ergashbek0303/gpt-article) | Generates articles with an LLM API | Python, OpenAI |
 | [Profile-backend](https://github.com/Ergashbek0303/Profile-backend) | Backend API for a profile/portfolio site | Python, FastAPI |
+| ESP32 Smart Scale | IoT smart scale: weighs products with a load cell, calculates prices and keeps a shopping cart in a web interface | ESP32, C++, HX711 |
 
 ## 📫 Contact
 
