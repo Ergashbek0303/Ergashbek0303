@@ -2,7 +2,7 @@
 
 **AI/ML Engineer** from Tashkent, Uzbekistan. I build speech AI, LLM-powered backends, OCR and computer vision systems, and complete business products.
 
-- 🏪 Built **Expert CRM**, a CRM + online shop + Telegram bot for a multi-branch retail business
+- 🏪 Built **Expert CRM**, a CRM + online shop + Telegram bot for a multi-branch retail business ([expert-group.uz](https://expert-group.uz))
 - 🎙️ Speech AI for Uzbek and Russian: speech-to-text, text-to-speech, voice assistants (Whisper, Transformers)
 - 🧾 Offline OCR with local vision LLMs (Qwen3-VL via Ollama, PaddleOCR)
 - 🤖 LLM integrations: Claude and OpenAI APIs, function calling, AI agents
@@ -22,8 +22,10 @@
 
 A complete business system built for a retail company with several branches and a central warehouse.
 
+🌐 **Live:** [expert-group.uz](https://expert-group.uz)
+
 - **CRM:** product catalog, stock per branch, sales, purchases, expenses, returns, defects, credit sales and profit/loss analytics
-- **Roles and access:** admin, manager, branch owner, branch staff and warehouse roles, with branch-level data isolation enforced on the server and an audit trail
+- **Roles and access:** admin, manager, branch owner, cashier and warehouse roles, with branch-level data isolation enforced on the server and an audit trail
 - **Online shop:** customers order on the website; orders are confirmed in the CRM, turned into picking tasks, and tracked by the customer until delivery
 - **Telegram bot:** catalog, cart, ordering, order history, phone verification, plus status notifications to customers and alerts to staff
 - **AI / OCR, fully offline:** a photo of a paper invoice becomes warehouse transfer lines automatically (local Qwen3-VL via Ollama); handwritten order lists are read and priced in the bot
@@ -40,10 +42,8 @@ A complete business system built for a retail company with several branches and 
 | [wakeword](https://github.com/Ergashbek0303/wakeword) | On-device wake-word detection | C, ESP32 |
 | [gpt-article](https://github.com/Ergashbek0303/gpt-article) | Generates articles with an LLM API | Python, OpenAI |
 | [Profile-backend](https://github.com/Ergashbek0303/Profile-backend) | Backend API for a profile/portfolio site | Python, FastAPI |
-| ESP32 Smart Scale | IoT smart scale: weighs products with a load cell, calculates prices and keeps a shopping cart in a web interface | ESP32, C++, HX711 |
 
 ## 📫 Contact
 
 - Email: [ergshbek2004@gmail.com](mailto:ergshbek2004@gmail.com)
-- Phone number: +998998703298
 - Open to remote AI/ML engineering roles and freelance projects.
